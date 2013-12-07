@@ -11,6 +11,6 @@ Then we have to make junit insert data in our DB before every test. Implement se
 ***
 Implementing the tearDown() method is not necessary.
 ***
-**WARNING: if an item is inserted manually(by calling dao.save), thus incrementing the id, the latter will be "consumed".**
+**WARNING: if an item is inserted manually(by calling dao.save), thus incrementing the id, the latter will be "consumed".** IDs will be reset only when the table is dropped and recreated.
 ***
 Happy testing.
