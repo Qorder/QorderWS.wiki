@@ -1,4 +1,4 @@
-### All DAO interfaces must contain the above methods.
+All DAO interfaces must contain the above methods.
 
 	boolean save(Object obj);
 	boolean update(Object obj); 
