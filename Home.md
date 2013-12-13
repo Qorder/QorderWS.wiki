@@ -1,1 +1,1 @@
-Welcome to the QorderWs wiki!
+https://github.com/Qorder/QorderWs/wiki/_pages
