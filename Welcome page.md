@@ -1,4 +1,4 @@
-## Welcome to QorderWS wiki! 
+## Welcome to the QorderWS wiki! 
 **Qorder's web service part project.**
 
 # Wiki Pages
