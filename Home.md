@@ -3,4 +3,4 @@
 
 # Wiki Pages
 * [Branch management guidelines](https://github.com/Qorder/QorderWS/wiki/Branch-management-guidelines)
-* [Create a database test case](https://github.com/Qorder/QorderWS/wiki/DBunit-testing-procedure)
+* [Create a database test case](https://github.com/Qorder/QorderWS/wiki/Create-a-database-test-case)
