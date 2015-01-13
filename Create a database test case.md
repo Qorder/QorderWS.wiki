@@ -36,7 +36,7 @@ Then we have to make JUnit insert data in our dataset before each test, by imple
 
 > Implementing the `tearDown()` method is not necessary.
 
-## WARNING 
+### WARNING 
 If an item is inserted manually, let's say, by calling repository's `save()` method, thus incrementing the id, 
 the latter will be "consumed". Those will be reset after the test run, when the transaction rollback takes place.
 
