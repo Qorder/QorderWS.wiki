@@ -22,7 +22,7 @@ The on test DataSource (db) must be injected into the test case (through spring 
 
  `}`
 
-> _myTestData.xml file, contains the test schema, with data we will be inserting in our dataset before every test_
+> _myTestData.xml, contains the datasource, that would be inserted in the dataset before each test_
 
 Then we have to make JUnit insert data in our dataset before each test, by implementing `setUp()` as follows:
 
